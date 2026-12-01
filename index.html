@@ -3,53 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hello</title>
+    <title>The Art Within a Lens</title>
 <link rel = "stylesheet" href = "newcss"
 </head>
 <body>
-  <h1>Hello</h1>  
-  <p>How are you doing</p>
-  <p>Today is a great day!</p>
-  let sphereX = 50;
-let squareX = 100;
-let exploding = 250;
-let y = 10;
-let a = 5;
-let l = 5;
-let x = 10;
-function setup() {
-  createCanvas(400, 400, WEBGL);
-}
+  <h1>The Beauty of Photography</h1>  
+  <p>Welcome!</p>
+  <p>Here you will find many photos across subjects such as:
+    <ul>
+      <li> Landscape</li>
+      <li> Wildlife</li>
+      <li> Automotives</li>
+    </ul>
+     <p>All photos taken on Canon EOS R50.</p>
+  
+<h2> A guide on how to take these photos:</h2>
+<h3> Cars</h3>
+<p>Try to find different angles, and if you are only photographing part of the car, 
+  try to zoom in and use a low aperture (blur).</p>
+<h3>Wildlife</h3>
+<p>Similar to car photography, use a low aperture and try to get close up.</p>
+<h3>Landscape</h3>
+<p>This is usually easiest to do with a phone, especially if the phone is one of the newer ones.
+   However, landscape photography is more than just capturing a sunset.
+    You still need to edit, crop, and remove any grain (which can make a photo look less clear).</p>
 
-function draw() {
-  background(220);
-  orbitControl();
 
-  square(-100, -100, 230);
 
-  push();
-  translate(sphereX, 0, 0);
-  square(-100, -100, 230);
-  if (sphereX > 115 && sphereX < 500) {
-    fill(255, 0, 0);
-  } else {
-    fill(100);
-    for (let i = 0; i < l; i++) {
-      let x = y + a * i;
-      rect(30, 30, 50);
-    }
-
-    sphere(sphereX);
-    sphere(50);
-    pop();
-    if (keyIsDown(UP_ARROW)) {
-      sphereX = sphereX + 3;
-    }
-    if (keyIsDown(DOWN_ARROW)) {
-      sphereX = sphereX - 3;
-    }
-  }
-}
 
 </body>
 </html>
