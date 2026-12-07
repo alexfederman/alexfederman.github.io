@@ -1,0 +1,8 @@
+body {
+    background-color: rgb(84, 255, 84);
+}
+  
+img {
+  background-image: url("IMG_1567.jpg"); width: 200px; height: 200px;
+  border-width: medium;
+  border-color: black;
