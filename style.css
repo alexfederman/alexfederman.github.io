@@ -1,8 +1,5 @@
 body {
-    background-color: rgb(84, 255, 84);
+    background-color: rgba(17, 152, 206, 0.144);
 }
-  
-img {
-  background-image: url("IMG_1567.jpg"); width: 200px; height: 200px;
-  border-width: medium;
-  border-color: black;
+  h1 {background-color: rgb(255, 255, 255);}
+img {width: 300px};
