@@ -1,5 +1,27 @@
 body {
-    background-color: rgba(17, 152, 206, 0.144);
+  background-color: rgba(17, 152, 206, 0.144);
 }
-  h1 {background-color: rgb(255, 255, 255);}
-img {width: 300px};
+
+h1 {
+  background-color: rgb(255, 255, 255);
+}
+
+img {
+  width: 200px;
+}
+
+h2 {
+  background-color: rgb(203, 248, 203);
+}
+
+img {
+  border-width: 10px;
+}
+
+img {
+  border-color: black;
+}
+
+p {
+  font-size: 20px;
+}

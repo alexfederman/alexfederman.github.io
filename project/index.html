@@ -1,21 +1,29 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Photos</title>
-<link rel = "stylesheet" href = "../style.css">
-</head>    
+    <link rel="stylesheet" href="../style.css">
+</head>
+
 <body>
-<h1>My Photos</h1>
-<p>Here is a collection of photos I have taken across the Bay Area, San Diego,
- Los Angeles, and Cape Cod.</p>
-<div class="best-photos">
- <img src="../images/goldengatebridge.jpg" alt="goldengatebridge" />
- <img src="../images/steeringwheel.jpg" alt="steeringwheel" />
- <img src="../images/sunset.jpg" alt="sunset" />
-</div>
-if (keyIsPressed(UP_ARROW)) {
-    show description
-}
+    <h1>My Photos</h1>
+    <p>Here is a collection of photos I have taken across the Bay Area, San Diego,
+        and Cape Cod.</p>
+    <div class="best-photos">
+        <img id="goldengatebridge-image" src="../images/goldengatebridge.jpg" alt="goldengatebridge" />
+        <p id="goldengatebridge-caption" hidden>Golden Gate Bridge</p>
+        <img id="sunset-image" src="../images/sunset.jpg" alt="sunset" />
+        <p id="sunset-caption" hidden>Sunset</p>
+        <img id="steeringwheel-image" src="../images/steeringwheel.jpg" alt="steeringwheel" />
+        <p id="steeringwheel-caption" hidden>Steering Wheel</p>
+        
+     
+    </div>
+
+    <script src="../javascript/script.js"></script>
+</body>
+
+</html>
