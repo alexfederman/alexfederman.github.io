@@ -4,6 +4,9 @@ let steeringWheelCaptionEl = document.getElementById("steeringwheel-caption");
 let steeringWheelImageEl = document.getElementById("steeringwheel-image");
 let sunsetCaptionEl = document.getElementById("sunset-caption");
 let sunsetImageEl = document.getElementById("sunset-image");
+let images = {goldenGateImageEl, steeringWheelImageEl, sunsetImageEl}
+    let captions = [goldenGateCaptionEl, steeringWheelCaptionEl, sunsetCaptionEl];
+};
 
 
 goldenGateImageEl.addEventListener("click", function() {
@@ -15,13 +18,21 @@ steeringWheelImageEl.addEventListener("click", function() {
 sunsetImageEl.addEventListener("click", function() {
     sunsetCaptionEl.hidden = !sunsetCaptionEl.hidden;
 });
-for (let goldenGateImageEl of goldenGateImageEl) {
-    goldenGateImageEl.addEventListener("click", function() {
-        goldenGateCaptionEl.hidden = !goldenGateCaptionEl.hidden;
+
+    for (let i = 0; i < images.length; i++) {
+    images[i].addEventListener("click", function() {
+        captions[i].hidden = !captions[i].hidden;
     });
 }
-if ((UP_ARROW is clicked || DOWN_ARROW is clicked)) {
-    goldenGateCaptionEl.hidden = true;
-    steeringWheelCaptionEl.hidden = true;
-    sunsetCaptionEl.hidden = true;
-}
+
+
+document.addEventListener("keydown", function(event) {
+    if (event.key === "ArrowUp" || event.key === "ArrowDown") {
+        goldenGateCaptionEl.hidden = true;
+        steeringWheelCaptionEl.hidden = true;
+        sunsetCaptionEl.hidden = true;
+    }
+
+
+
+});
